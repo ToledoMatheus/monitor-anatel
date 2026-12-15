@@ -1,16 +1,16 @@
 {
-  "total": 20,
-  "vigentes": 13,
+  "total": 21,
+  "vigentes": 14,
   "revogados": 6,
   "desconhecidos": 1,
-  "novos_ultimos_30_dias": 3,
+  "novos_ultimos_30_dias": 4,
   "por_categoria": {
-    "Atos de Requisitos Tecnicos de Gestao do Espectro": 3,
+    "Atos de Requisitos Tecnicos de Gestao do Espectro": 4,
     "Atos de Certificacao de Produtos": 6,
     "Resolucoes": 11
   },
   "por_ano": {
-    "2026": 20
+    "2026": 21
   },
-  "ultima_atualizacao": "2026-12-12T05:00:04+00:00"
+  "ultima_atualizacao": "2026-12-15T09:23:23+00:00"
 }
